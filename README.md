@@ -13,7 +13,7 @@
 
 - 🌐 Built-in VNC server, so it runs headless
 - 👾 NES (NTSC and PAL) with 43 mappers, including MMC3 and MMC5
-- 🟩 Game Boy (DMG) and Game Boy Advance (both need a BIOS file)
+- 🟩 Game Boy (DMG),Color and Game Boy Advance (both need a BIOS file)
 - 💾 Monitor with `savevm`, `loadvm`, `screendump`, memory inspection and device hotplug
 - 🎵 Sound through PulseAudio or WAV recording
 - 🔋 Battery saves and 🔫 NES Zapper light gun
